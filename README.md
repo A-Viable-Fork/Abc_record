@@ -2,6 +2,12 @@
 
 A public, dated record of predictions made before a proof was released.
 
+<!-- layers:begin -->
+## Where this fits
+
+A pattern for making predictions that cannot be backdated: each attempt is sealed by its hash before the answer is public, the hashes are rolled into a Merkle root, and the root is timestamped in Bitcoin. When the answer is released, anyone can check that a published record was written before it.
+<!-- layers:end -->
+
 On 2026-12-07 proofs of a strong form of the abc conjecture were announced, with only the Lean statements released. Before any proof or route becomes public, AI models are asked how they would prove the statement, under several controlled conditions. Each attempt is sealed: its full record stays private until the proof is released, and only its hash is published here.
 
 ## What is here
