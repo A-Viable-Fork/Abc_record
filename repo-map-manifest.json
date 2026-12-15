@@ -1,0 +1,10 @@
+{
+  "dirs": {
+    ".": "A public, dated record of hashes of AI proof attempts on the abc conjecture, sealed before the proof was released."
+  },
+  "docs": {
+    "README.md": "What the record holds, how to check it once the proof is out, and what it tests.",
+    "infra.json": "Which of the shared kit's checks this repository runs.",
+    "infra.lock.json": "Pins the vendored kit in .infra/ to a Repo-Infrastructure commit; written by its vendor tool."
+  }
+}
